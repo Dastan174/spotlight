@@ -1,0 +1,21 @@
+.container {
+  padding-block: 40px;
+  .mainContainer {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 25px;
+    .top {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      select {
+        padding: 8px 16px;
+      }
+      img{
+        width: 150px;
+      }
+    }
+  }
+}

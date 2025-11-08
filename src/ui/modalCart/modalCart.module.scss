@@ -1,0 +1,55 @@
+.modal {
+  max-width: 320px;
+  height: 320px;
+  padding: 15px 25px;
+  border: 1px solid black;
+  width: 100%;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background: #fff;
+  z-index: 10000;
+  .close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    cursor: pointer;
+  }
+  span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .title {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 18px;
+    img {
+      width: 60px;
+      height: 80px;
+      object-fit: contain;
+    }
+  }
+  .btns {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    button {
+      width: 100%;
+      padding: 12px 21px;
+      cursor: pointer;
+      &:first-child {
+        background: none;
+        border: 1px solid black;
+      }
+      &:nth-child(2) {
+        background: rgb(252 228 119);
+      }
+    }
+  }
+}

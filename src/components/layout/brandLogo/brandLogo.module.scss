@@ -1,0 +1,25 @@
+.container {
+  padding-block: 40px;
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+    p,
+    h4 {
+      width: 80%;
+    }
+    img {
+      width: 100px;
+    }
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      span {
+        font-size: 20px;
+      }
+    }
+  }
+}

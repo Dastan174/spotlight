@@ -1,0 +1,57 @@
+.container {
+  padding-block: 40px;
+  .mainContainer {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 25px;
+    position: relative;
+    .cartModal {
+      position: absolute;
+      right: 40px;
+      top: 0;
+      width: 320px;
+    }
+    .images {
+      max-width: 650px;
+      width: 100%;
+      img {
+        width: 100%;
+        object-fit: cover;
+        &:first-child {
+          height: 500px;
+        }
+        &:last-child {
+          max-width: 250px;
+          height: 250px;
+        }
+      }
+    }
+    .main {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: start;
+      flex: 1;
+      .checkout {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 15px;
+        width: 80%;
+        button {
+          width: 100%;
+          padding: 17px 24px;
+          cursor: pointer;
+          &:first-child {
+            background: none;
+            border: 1px solid black;
+          }
+          &:last-child {
+            background: rgb(252 228 119);
+          }
+        }
+      }
+    }
+  }
+}

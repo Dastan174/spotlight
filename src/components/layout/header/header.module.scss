@@ -1,0 +1,19 @@
+.container {
+  padding-block: 20px;
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    img {
+      width: 140px;
+    }
+    nav {
+      display: flex;
+      gap: 15px;
+      span {
+        font-size: 28px;
+        cursor: pointer;
+      }
+    }
+  }
+}

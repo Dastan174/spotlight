@@ -1,0 +1,30 @@
+.card {
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px 15px;
+  gap: 40px;
+  .title {
+    flex: 1;
+  }
+  img {
+    width: 80px;
+    height: 100px;
+    object-fit: contain;
+  }
+  .btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    button {
+      &:first-child {
+        background: red;
+      }
+      &:last-child {
+        background: rgb(252 228 119);
+      }
+    }
+  }
+}
